@@ -1,7 +1,4 @@
-# Python program to plot the function
-# y = 6 - 6x^2 + x^4
-# for x in [-6, 6]
-
+# Python program to plot the function y = 6 - 6x^2 + x^4 for x in [-6, 6]
 import numpy as np
 import matplotlib.pyplot as plt
 

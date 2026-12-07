@@ -1,4 +1,4 @@
-# Simple Python Program to Solve Linear Equations and Plot the Solution Graph
+# Python Program to Solve Linear Equations and Plot the Solution Graph
 
 import numpy as np
 import matplotlib.pyplot as plt
